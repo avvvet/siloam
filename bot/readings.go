@@ -82,7 +82,7 @@ func parseBillCommand(text string) (float64, bool) {
 func isSubmissionOpen() bool {
 	loc, _ := time.LoadLocation("Europe/Moscow")
 	now := time.Now().In(loc)
-	return now.Day() == 6 || now.Day() == 7
+	return now.Day() == 6 || now.Day() == 7 || now.Day() == 8 || now.Day() == 9 || now.Day() == 10 || now.Day() == 11 || now.Day() == 12
 }
 
 // isBeforeWindow returns true if before the 6th
