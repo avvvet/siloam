@@ -17,7 +17,7 @@ import (
 	"golang.org/x/image/math/fixed"
 )
 
-const additionalFeeNote = "1,760 Birr is for water pump, staircase light electricity and bank service charge (110 Birr per unit)"
+const additionalFeeNote = "2,000 Birr is for water pump, staircase light electricity and 160 Birr bank service charge (135 Birr per unit)"
 
 // calculateBill computes each unit's bill share from readings and previous readings
 func calculateBill(readings map[string]*db.Reading, previous map[string]int, totalBill float64, additionalFee float64) *db.Bill {
